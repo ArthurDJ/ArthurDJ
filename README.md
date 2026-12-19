@@ -6,7 +6,7 @@ Portfolio, project write-ups and blog: **[jackdeng.cc](https://www.jackdeng.cc)*
 
 ## What I work on
 
-Software engineer (backend) at Value Windows & Doors since January 2024 (official title: ERP Specialist):
+Software engineer (backend) at Value Windows & Doors since January 2024:
 
 - Designed and built three production systems on .NET 10 / ASP.NET Core as the sole engineer, from architecture and data model to deployment and operations: an internal data hub (66 pages, 65 API modules) used by 30+ staff, and two B2B customer portals serving ~200 customers.
 - Built the integration layer between NetSuite (SuiteQL) and SQL Server: scheduled sync jobs with run locking, daily cross-system reconciliation and pre-submit duplicate-order checks, replacing ~150 hours a month of manual work (~80%).
