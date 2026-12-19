@@ -6,11 +6,12 @@ Portfolio, project write-ups and blog: **[jackdeng.cc](https://www.jackdeng.cc)*
 
 ## What I work on
 
-ERP Specialist (software engineering — backend & data) at Value Windows & Doors, since January 2024:
+Software engineer (backend) at Value Windows & Doors since January 2024 (official title: ERP Specialist):
 
-- Built and run three .NET 10 apps on the company ERP: a data hub that six departments work in, and two portals that are open to customers.
-- Moved core documents (sales orders, purchase orders, receipts, fulfilments, item data) from a legacy ERP to NetSuite in four months, with migration and sync scripts in C# and Python.
-- Helped design and build the Databricks + dbt data platform (Bronze → Silver → Gold → Mart). I own its purchasing and supply-chain domain: 60+ dbt models.
+- Designed and built three production systems on .NET 10 / ASP.NET Core as the sole engineer, from architecture and data model to deployment and operations: an internal data hub (66 pages, 65 API modules) used by 30+ staff, and two B2B customer portals serving ~200 customers.
+- Built the integration layer between NetSuite (SuiteQL) and SQL Server: scheduled sync jobs with run locking, daily cross-system reconciliation and pre-submit duplicate-order checks, replacing ~150 hours a month of manual work (~80%).
+- Rebuilt three legacy services as one system and cut over in 7 days; shipped 540+ production releases through a deploy pipeline that backs up, smoke-tests and rolls back automatically on failure.
+- Supported colleagues on the Databricks + dbt data platform; built 60+ dbt models for the purchasing and supply-chain domain.
 
 That code is private, so the write-ups are on my site.
 
@@ -20,7 +21,7 @@ That code is private, so the write-ups are on my site.
 - [B2B Customer Portal](https://www.jackdeng.cc/en/projects/b2b-customer-portal): customers check stock and their own prices and order online; approved orders go into the ERP with no re-keying.
 - [Order Tracking Portal](https://www.jackdeng.cc/en/projects/order-tracking-portal): customers check order status, production progress, invoices, payments and lead times.
 - [ERP migration to NetSuite](https://www.jackdeng.cc/en/projects/erp-migration): four months, C# and Python, plus the scripts that keep the two systems in step.
-- [Manufacturing analytics platform](https://www.jackdeng.cc/en/projects/enterprise-manufacturing-analytics): dbt + Databricks models behind the manufacturing, inventory, sales and workforce reports.
+- [Manufacturing analytics platform](https://www.jackdeng.cc/en/projects/enterprise-manufacturing-analytics): the Databricks + dbt platform behind the manufacturing, inventory, sales and workforce reports. I support colleagues on it and built the purchasing and supply-chain models.
 - [jackdeng.cc](https://www.jackdeng.cc/en/projects/jackdeng-hub) ([source](https://github.com/ArthurDJ/jackdeng-hub)): Next.js 16 and Payload CMS 3 in one app, Supabase Postgres, Vercel, English and Chinese.
 
 Open source:
