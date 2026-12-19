@@ -1,0 +1,44 @@
+# Jack Deng
+
+Software Engineer · Backend & Data, based in California. Most of my work is on the backend and data side: ERP integrations, data pipelines, and the internal tools people run their day on.
+
+Portfolio, project write-ups and blog: **[jackdeng.cc](https://www.jackdeng.cc)**
+
+## What I work on
+
+ERP Specialist (software engineering — backend & data) at Value Windows & Doors, since January 2024:
+
+- Built and run three .NET 10 apps on the company ERP: a data hub that six departments work in, and two portals that are open to customers.
+- Moved core documents (sales orders, purchase orders, receipts, fulfilments, item data) from a legacy ERP to NetSuite in four months, with migration and sync scripts in C# and Python.
+- Helped design and build the Databricks + dbt data platform (Bronze → Silver → Gold → Mart). I own its purchasing and supply-chain domain: 60+ dbt models.
+
+That code is private, so the write-ups are on my site.
+
+## Selected projects
+
+- [DataHub](https://www.jackdeng.cc/en/projects/data-hub): internal data hub on .NET 10 that replaced three older services. It sends a discrepancy report every day and stops duplicate orders before they are submitted.
+- [B2B Customer Portal](https://www.jackdeng.cc/en/projects/b2b-customer-portal): customers check stock and their own prices and order online; approved orders go into the ERP with no re-keying.
+- [Order Tracking Portal](https://www.jackdeng.cc/en/projects/order-tracking-portal): customers check order status, production progress, invoices, payments and lead times.
+- [ERP migration to NetSuite](https://www.jackdeng.cc/en/projects/erp-migration): four months, C# and Python, plus the scripts that keep the two systems in step.
+- [Manufacturing analytics platform](https://www.jackdeng.cc/en/projects/enterprise-manufacturing-analytics): dbt + Databricks models behind the manufacturing, inventory, sales and workforce reports.
+- [jackdeng.cc](https://www.jackdeng.cc/en/projects/jackdeng-hub) ([source](https://github.com/ArthurDJ/jackdeng-hub)): Next.js 16 and Payload CMS 3 in one app, Supabase Postgres, Vercel, English and Chinese.
+
+Open source:
+
+- [flight-trip-planning](https://github.com/ArthurDJ/flight-trip-planning): a Claude skill for deciding which flight to book when the cheapest one may be the wrong choice.
+- [rental-search](https://github.com/ArthurDJ/rental-search): a Claude skill that ranks rental listings by rush-hour commute, true monthly cost, availability and scam checks.
+
+**Stack:** C# / .NET, ASP.NET Core, Python, SQL (SQL Server, PostgreSQL), NetSuite / SuiteQL, Databricks, dbt, TypeScript, React, Vue, Next.js
+
+## Recent writing
+
+- [Each layer assumes the one in front has failed](https://www.jackdeng.cc/en/blog/each-layer-assumes-the-last-failed) (Nov 2026)
+- [The redirect I explained away: mobile LCP 3.8 s → 2.2 s](https://www.jackdeng.cc/en/blog/the-redirect-i-explained-away) (Nov 2026)
+- [One app, one deploy: running a CMS inside Next.js](https://www.jackdeng.cc/en/blog/one-app-one-deploy) (Oct 2026)
+- [Migration notes said "off by at most one." It was two days.](https://www.jackdeng.cc/en/blog/from-sql-server-to-databricks) (Sep 2026)
+
+More at [jackdeng.cc/en/blog](https://www.jackdeng.cc/en/blog).
+
+## Contact
+
+[Email](mailto:dj3013158@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jie-jack-deng) · [jackdeng.cc](https://www.jackdeng.cc)
